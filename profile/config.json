@@ -1,0 +1,100 @@
+{
+  "username": "Sumit-Saurabh98",
+  "shortName": "SUMIT",
+  "fullName": "Sumit Saurabh",
+  "role": "Full-stack engineer building search, recommendations and AI agents",
+  "location": "Bengaluru, India",
+  "tagline": "Software Engineer @ Horizon Broadband",
+
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.12, "y": 0.03, "size": 0.74 },
+    "backgroundTolerance": 10
+  },
+
+  "about": [
+    { "message": "building AI-native dev tools and agentic workflows", "date": "today" },
+    { "message": "learning agent evals and RAG retrieval tuning", "date": "this week" },
+    { "message": "shipped How It Clicks, a 10-agent YouTube pipeline", "date": "last month" },
+    { "message": "started as a full-stack engineer, now SE @ Horizon Broadband", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "OpenSearch", "icon": "opensearch" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "AWS", "icon": "amazonwebservices", "fallback": "cloud" },
+    { "name": "Docker", "icon": "docker" }
+  ],
+
+  "projects": [
+    {
+      "name": "howitclicks",
+      "url": "https://github.com/Sumit-Saurabh98/howitclicks",
+      "description": "Ten AI agents that run a YouTube channel end to end: research, scripts, voiceover, video, upload and stats.",
+      "language": "TypeScript",
+      "tags": ["ai-agents", "llm", "automation"]
+    },
+    {
+      "name": "closed-loop",
+      "url": "https://github.com/Sumit-Saurabh98/closed-loop",
+      "description": "From a community bug report to a merged fix and a reply to the reporter, with people and AI agents working together.",
+      "language": "JavaScript",
+      "tags": ["ai-agents", "devtools", "hackathon"]
+    },
+    {
+      "name": "kuvaka",
+      "url": "https://github.com/Sumit-Saurabh98/kuvaka",
+      "description": "Backend for a Gemini chat clone with Stripe subscriptions, a Redis message queue and Prisma on PostgreSQL.",
+      "language": "TypeScript",
+      "tags": ["gemini", "stripe", "redis"]
+    },
+    {
+      "name": "readable",
+      "url": "https://github.com/Sumit-Saurabh98/readable",
+      "description": "A full-featured LMS in Next.js 15 with secure auth, analytics, video streaming and Stripe payments.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "lms", "stripe"]
+    }
+  ],
+
+  "links": [
+    { "label": "Portfolio", "url": "https://sumit-saurabh98.github.io", "icon": "globe", "fallback": "globe" },
+    { "label": "GitHub", "url": "https://github.com/Sumit-Saurabh98", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/iamrealsubh", "icon": "linkedin", "fallback": "linkedin" },
+    { "label": "Email", "url": "mailto:sumitsaurabh112@gmail.com", "icon": "gmail", "fallback": "mail" }
+  ],
+
+  "languages": {
+    "exclude": ["Jupyter Notebook"],
+    "show": 6
+  },
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
