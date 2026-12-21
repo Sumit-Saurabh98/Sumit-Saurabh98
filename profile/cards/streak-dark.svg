@@ -402,6 +402,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,monospace;white-space:p
 <rect x="912.4" y="182" width="13" height="13" rx="2.5" fill="#5A0D12" class="pop d38"/>
 <rect x="912.4" y="198.4" width="13" height="13" rx="2.5" fill="#24100F" class="pop d38"/>
 <rect x="928.8" y="100" width="13" height="13" rx="2.5" fill="#24100F" class="pop d36"/>
+<rect x="928.8" y="116.4" width="13" height="13" rx="2.5" fill="#24100F" class="pop d37"/>
 <rect x="779.7" y="98.5" width="16" height="16" rx="3.5" fill="none" stroke="#FBF3EC" stroke-width="1.8" class="pop d48"/>
 <rect x="779.7" y="114.9" width="16" height="16" rx="3.5" fill="none" stroke="#FBF3EC" stroke-width="1.8" class="pop d51"/>
 <rect x="779.7" y="131.3" width="16" height="16" rx="3.5" fill="none" stroke="#FBF3EC" stroke-width="1.8" class="pop d54"/>
@@ -424,7 +425,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,monospace;white-space:p
 <rect x="985.1999999999999" y="80" width="4" height="52" rx="1" fill="#9A1218" class="pop d8"/>
 <text xml:space="preserve" x="1001.2" y="92" font-size="13" fill="#A98F8B" class="fade d8">Total contributions</text>
 <text xml:space="preserve" x="1001.2" y="116" font-size="22" font-weight="700" fill="#FBF3EC" class="rise d10">777</text>
-<text xml:space="preserve" x="1001.2" y="134" font-size="12" fill="#A98F8B" class="fade d12">Dec 21, 2025 – Dec 20, 2026</text>
+<text xml:space="preserve" x="1001.2" y="134" font-size="12" fill="#A98F8B" class="fade d12">Dec 21, 2025 – Dec 21, 2026</text>
 <rect x="985.1999999999999" y="146" width="4" height="52" rx="1" fill="#9A1218" class="pop d12"/>
 <text xml:space="preserve" x="1001.2" y="158" font-size="13" fill="#A98F8B" class="fade d12">Current streak</text>
 <text xml:space="preserve" x="1001.2" y="182" font-size="22" font-weight="700" fill="#FBF3EC" class="rise d14">0 days</text>
