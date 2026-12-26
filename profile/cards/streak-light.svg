@@ -12,7 +12,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,monospace;white-space:p
 @keyframes flip{0%{transform:scaleX(0);animation-timing-function:cubic-bezier(.2,.7,.3,1)}3.85%{transform:scaleX(1)}84%{transform:scaleX(1);animation-timing-function:cubic-bezier(.2,.7,.3,1)}86.69%,100%{transform:scaleX(0)}}
 @keyframes growy{0%{transform:scaleY(0);animation-timing-function:linear}13.85%{transform:scaleY(1)}84%{transform:scaleY(1)}87.85%,100%{transform:scaleY(0)}}
 
-.d0{animation-delay:0s}.d1{animation-delay:0.05s}.d2{animation-delay:0.1s}.d3{animation-delay:0.15s}.d4{animation-delay:0.2s}.d5{animation-delay:0.25s}.d6{animation-delay:0.3s}.d7{animation-delay:0.35s}.d8{animation-delay:0.4s}.d9{animation-delay:0.45s}.d10{animation-delay:0.5s}.d11{animation-delay:0.55s}.d12{animation-delay:0.6s}.d13{animation-delay:0.65s}.d14{animation-delay:0.7s}.d15{animation-delay:0.75s}.d16{animation-delay:0.8s}.d17{animation-delay:0.85s}.d18{animation-delay:0.9s}.d19{animation-delay:0.95s}.d20{animation-delay:1s}.d21{animation-delay:1.05s}.d22{animation-delay:1.1s}.d23{animation-delay:1.15s}.d24{animation-delay:1.2s}.d25{animation-delay:1.25s}.d26{animation-delay:1.3s}.d27{animation-delay:1.35s}.d28{animation-delay:1.4s}.d29{animation-delay:1.45s}.d30{animation-delay:1.5s}.d31{animation-delay:1.55s}.d32{animation-delay:1.6s}.d33{animation-delay:1.65s}.d34{animation-delay:1.7s}.d35{animation-delay:1.75s}.d36{animation-delay:1.8s}.d37{animation-delay:1.85s}.d38{animation-delay:1.9s}.d48{animation-delay:2.4s}.d51{animation-delay:2.55s}.d54{animation-delay:2.7s}.d58{animation-delay:2.9s}.d61{animation-delay:3.05s}.d64{animation-delay:3.2s}.d67{animation-delay:3.35s}.d70{animation-delay:3.5s}.d74{animation-delay:3.7s}.d77{animation-delay:3.85s}.d80{animation-delay:4s}
+.d0{animation-delay:0s}.d1{animation-delay:0.05s}.d2{animation-delay:0.1s}.d3{animation-delay:0.15s}.d4{animation-delay:0.2s}.d5{animation-delay:0.25s}.d6{animation-delay:0.3s}.d7{animation-delay:0.35s}.d8{animation-delay:0.4s}.d9{animation-delay:0.45s}.d10{animation-delay:0.5s}.d11{animation-delay:0.55s}.d12{animation-delay:0.6s}.d13{animation-delay:0.65s}.d14{animation-delay:0.7s}.d15{animation-delay:0.75s}.d16{animation-delay:0.8s}.d17{animation-delay:0.85s}.d18{animation-delay:0.9s}.d19{animation-delay:0.95s}.d20{animation-delay:1s}.d21{animation-delay:1.05s}.d22{animation-delay:1.1s}.d23{animation-delay:1.15s}.d24{animation-delay:1.2s}.d25{animation-delay:1.25s}.d26{animation-delay:1.3s}.d27{animation-delay:1.35s}.d28{animation-delay:1.4s}.d29{animation-delay:1.45s}.d30{animation-delay:1.5s}.d31{animation-delay:1.55s}.d32{animation-delay:1.6s}.d33{animation-delay:1.65s}.d34{animation-delay:1.7s}.d35{animation-delay:1.75s}.d36{animation-delay:1.8s}.d37{animation-delay:1.85s}.d38{animation-delay:1.9s}.d39{animation-delay:1.95s}.d48{animation-delay:2.4s}.d51{animation-delay:2.55s}.d54{animation-delay:2.7s}.d58{animation-delay:2.9s}.d61{animation-delay:3.05s}.d64{animation-delay:3.2s}.d67{animation-delay:3.35s}.d70{animation-delay:3.5s}.d74{animation-delay:3.7s}.d77{animation-delay:3.85s}.d80{animation-delay:4s}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 
 <rect x="0.5" y="0.5" width="1279" height="299" rx="12" fill="#FBF3EC" stroke="#EAD3CC"/>
@@ -407,6 +407,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,monospace;white-space:p
 <rect x="928.8" y="149.2" width="13" height="13" rx="2.5" fill="#F7C6BF" class="pop d38"/>
 <rect x="928.8" y="165.6" width="13" height="13" rx="2.5" fill="#F1E2DD" class="pop d38"/>
 <rect x="928.8" y="182" width="13" height="13" rx="2.5" fill="#F1E2DD" class="pop d38"/>
+<rect x="928.8" y="198.4" width="13" height="13" rx="2.5" fill="#F1E2DD" class="pop d39"/>
 <rect x="779.7" y="98.5" width="16" height="16" rx="3.5" fill="none" stroke="#1E0B0C" stroke-width="1.8" class="pop d48"/>
 <rect x="779.7" y="114.9" width="16" height="16" rx="3.5" fill="none" stroke="#1E0B0C" stroke-width="1.8" class="pop d51"/>
 <rect x="779.7" y="131.3" width="16" height="16" rx="3.5" fill="none" stroke="#1E0B0C" stroke-width="1.8" class="pop d54"/>
@@ -429,7 +430,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,monospace;white-space:p
 <rect x="985.1999999999999" y="80" width="4" height="52" rx="1" fill="#F08A80" class="pop d8"/>
 <text xml:space="preserve" x="1001.2" y="92" font-size="13" fill="#7A5E5A" class="fade d8">Total contributions</text>
 <text xml:space="preserve" x="1001.2" y="116" font-size="22" font-weight="700" fill="#1E0B0C" class="rise d10">783</text>
-<text xml:space="preserve" x="1001.2" y="134" font-size="12" fill="#7A5E5A" class="fade d12">Dec 21, 2025 – Dec 25, 2026</text>
+<text xml:space="preserve" x="1001.2" y="134" font-size="12" fill="#7A5E5A" class="fade d12">Dec 21, 2025 – Dec 26, 2026</text>
 <rect x="985.1999999999999" y="146" width="4" height="52" rx="1" fill="#F08A80" class="pop d12"/>
 <text xml:space="preserve" x="1001.2" y="158" font-size="13" fill="#7A5E5A" class="fade d12">Current streak</text>
 <text xml:space="preserve" x="1001.2" y="182" font-size="22" font-weight="700" fill="#1E0B0C" class="rise d14">0 days</text>
